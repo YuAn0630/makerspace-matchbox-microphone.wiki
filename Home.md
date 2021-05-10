@@ -26,7 +26,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 ![sound reconation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.jpg)
 
 * **Noise cancellation (NC)** 
- -Noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
+ -Noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first unwanted sound.
 ![noise cancelation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.png)
 
 * **Sound recording and reproduction**
