@@ -8,7 +8,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 
 * The two pencil leads should be having a nearly similar flat surface to ensure that the bridging lead connects the two pencil leads firmly and have a complete circuit.
 
-* The width of the pencil lead must be larger to prevent breaking easily. (~1.0 mm)
+* The width of the pencil lead must be larger to prevent breaking easily. (1.0-2.0 mm)
 
 * Only one side of the earphones will produces sounds depends on how you connect the crocodile clips to the earphone jack. 
 
