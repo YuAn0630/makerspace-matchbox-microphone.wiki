@@ -12,6 +12,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 ![pencil leads](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(5).jpg)
 
 * Only one side of the earphones will produces sounds depends on how you connect the crocodile clips to the earphone jack. 
+![earphone jack](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(1).png)
 
 * Remember do not scratch the pencil lead too much or it will becomes too thin and break easily.
 
