@@ -10,6 +10,8 @@ When the switch of the battery pack is switches on, an electric current flows th
 
 * The width of the pencil lead must be larger to prevent breaking easily. (~1.0 mm)
 
-* Only one side of the earphones will produces sounds depends on how you connect the crocodile clips
+* Only one side of the earphones will produces sounds depends on how you connect the crocodile clips to the earphone jack. 
+
+* Remember do not scratch the pencil lead too much or it will becomes too thin and break easily.
 
 # Application
