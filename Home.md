@@ -21,6 +21,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 
 * **Sound recognition**
  -Sound recognition is a technology, which is based on both traditional pattern recognition theories and audio signal analysis methods. Sound recognition technologies contain preliminary data processing, feature extraction and classification algorithms. Sound recognition can classify feature vectors, feature vectors are created as a result of preliminary data processing and linear predictive coding.
+![sound reconation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.jpg)
 
 * **Noise cancellation (NC)** 
  -noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
