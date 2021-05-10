@@ -25,6 +25,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 
 * **Noise cancellation (NC)** 
  -noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
+![noise cancelation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.png)
 
 * **Sound recording and reproduction**
  -Sound recording and reproduction is an electrical, mechanical, electronic, or digital inscription and re-creation of sound waves, such as spoken voice, singing, instrumental music, or sound effects. 
