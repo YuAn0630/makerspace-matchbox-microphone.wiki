@@ -9,7 +9,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 * The two pencil leads should be having a nearly similar flat surface to ensure that the bridging lead connects the two pencil leads firmly and have a complete circuit.
 
 * The width of the pencil lead must be larger to prevent breaking easily. (1.0-2.0 mm)
-![pencil leads](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(5).jpg)
+![pencil lead](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(6).jpg)
 
 * Only one side of the earphones will produces sounds depends on how you connect the crocodile clips to the earphone jack. 
 ![earphone jack](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(1).png)
