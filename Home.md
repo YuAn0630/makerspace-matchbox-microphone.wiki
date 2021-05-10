@@ -17,9 +17,13 @@ When the switch of the battery pack is switches on, an electric current flows th
 # Application
 
 * Acoustic location
+ -Acoustic location is the use of sound to determine the distance and direction of its source or reflector. Location can be done actively or passively, and can take place in gases (such as the atmosphere), liquids (such as water), and in solids (such as in the earth).
 
-* Telecommunication
+* Sound recognition 
+ -Sound recognition is a technology, which is based on both traditional pattern recognition theories and audio signal analysis methods. Sound recognition technologies contain preliminary data processing, feature extraction and classification algorithms. Sound recognition can classify feature vectors, feature vectors are created as a result of preliminary data processing and linear predictive coding.
 
 * Noise cancellation (NC) 
+ -noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
 
 * Sound recording and reproduction
+ -Sound recording and reproduction is an electrical, mechanical, electronic, or digital inscription and re-creation of sound waves, such as spoken voice, singing, instrumental music, or sound effects. 
