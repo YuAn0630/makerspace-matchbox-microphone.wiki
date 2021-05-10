@@ -17,7 +17,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 # Application
 
 * **Acoustic location**
- -Acoustic location is the use of sound to determine the distance and direction of its source or reflector. Location can be done actively or passively, and can take place in gases (such as the atmosphere), liquids (such as water), and in solids (such as in the earth).
+ -Acoustic location is the use of sound to determine the distance and direction of its source or reflector. Location can be done actively or passively, and can take place in gases, liquids, and in solids.
 ![acoustic location](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage%20(3).jpg)
 
 
@@ -26,7 +26,7 @@ When the switch of the battery pack is switches on, an electric current flows th
 ![sound reconation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.jpg)
 
 * **Noise cancellation (NC)** 
- -noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
+ -Noise cancellation is a method for reducing unwanted sound by the addition of a second sound specifically designed to cancel the first.
 ![noise cancelation](https://github.com/YuAn0630/makerspace-matchbox-microphone/blob/main/Webp.net-resizeimage.png)
 
 * **Sound recording and reproduction**
