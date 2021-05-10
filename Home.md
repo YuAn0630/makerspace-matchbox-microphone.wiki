@@ -15,3 +15,11 @@ When the switch of the battery pack is switches on, an electric current flows th
 * Remember do not scratch the pencil lead too much or it will becomes too thin and break easily.
 
 # Application
+
+* Acoustic location
+
+* Telecommunication
+
+* Noise cancellation (NC) 
+
+* Sound recording and reproduction
